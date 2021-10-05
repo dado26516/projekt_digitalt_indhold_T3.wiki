@@ -1,1 +1,1 @@
-Skriv logbog her:
+Logbog:
