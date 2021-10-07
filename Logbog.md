@@ -1,5 +1,5 @@
 # 07-10-2021
-Vi begyndte at planlægge første sprint. Vi researchede støtteforeningen for retshjælp Fyn. For at få en bedre forståelse. 
+Vi begyndte at planlægge første sprint. Vi researchede støtteforeningen for retshjælp Fyn. For at få en bedre forståelse. Vi er dermed påbegyndt indholdsstrategien og har nået en stor del af denne. Vi regner med at færdiggøre den senest mandag eller tirsdag i den kommende uge.
 
 # 06-10-2021
 I denne lektion lærte vi om copywriting, hvor vi individuelt skrev om en tekst der skulle sælge Støtteforeningen. Her reduceret vi indholdet af teksten for grænse det ned til noget konkret. Hermed undersøgte, vi forskellige mediekanaler og fremlagde om dem efterfølgende. 
