@@ -2,7 +2,7 @@
 Vi begyndte at planlægge første sprint. Vi researchede støtteforeningen for retshjælp Fyn. For at få en bedre forståelse. Vi er dermed påbegyndt indholdsstrategien og har nået en stor del af denne. Vi regner med at færdiggøre den senest mandag eller tirsdag i den kommende uge.
 
 Vi er begyndt at lave et visuel board der inspirerer os. 
-![](danni-design.dk/projekt5/visuelboard)
+![](danni-design.dk/projekt5/visuelboard.PNG)
 
 Hermed er der arbejdet videre med SMP-modellen, som danner en ide af hvilken målgruppe vi vil ramme. Dermed er der lavet en persona, der danner et billede af vores målgruppe.
 
