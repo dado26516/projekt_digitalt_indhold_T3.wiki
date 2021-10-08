@@ -5,7 +5,7 @@ Vi er begyndt at lave et visuel board der inspirerer os.
 ![Visuelboard](danni-design.dk/projekt5/visuel1.PNG)
 
 Hermed er der arbejdet videre med SMP-modellen, som danner en ide af hvilken målgruppe vi vil ramme. Dermed er der lavet en persona, der danner et billede af vores målgruppe.
-
+![Visuelboard](danni-design.dk/projekt5/persona.jpg)
 
 
 # 06-10-2021
